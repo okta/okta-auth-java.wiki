@@ -32,7 +32,7 @@ Create a new group named `require-mfa` (remember the groupId you will need to po
 Head to `/admin/access/policies#sign-on` in your Okta Org, click the **Add New Okta Sign-on Policy** button. 
 Enter the values:
 * **Policy Name**: require-mfa
-* **Assign to Groups **: require-mfa
+* **Assign to Groups**: require-mfa
 
 Click the **Create Policy and Add Rule**.  Enable **Prompt for Factor** then press the **Create Rule** button.
 
